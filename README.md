@@ -1,16 +1,39 @@
-# React + Vite
+# Blood Bowl Blocking Quiz
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive quiz to practice Blood Bowl blocking math. Each round gives you a randomized pitch scenario with assists, blocked players, and strength totals. Your job: mark the assists, pick the number of block dice, and decide who chooses the result.
 
-Currently, two official plugins are available:
+## Features
+- Randomized scenarios on a 5×5 pitch with attacker/defender assists.
+- Per-team player count control (1–3 or random).
+- Instant feedback with a step-by-step explanation.
+- Scoreboard with best, average, and session history persisted in localStorage.
+- English and Spanish UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## How to Play
+1. Click team players (?) to mark who is assisting.
+2. Choose the number of block dice and who chooses the result.
+3. Submit to see the explanation and move to the next scenario.
 
-## React Compiler
+Quick rules (as shown in the app):
+- Equal strength → 1 die
+- Stronger side → 2 dice
+- More than 2× strength → 3 dice
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open the local dev server URL shown in your terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Scripts
+- `npm run dev` — start the Vite dev server
+- `npm run build` — production build
+- `npm run preview` — preview the production build locally
+- `npm run lint` — run ESLint
+
+## Tech Stack
+- React 19
+- Vite 7
+- ESLint 9
