@@ -1,0 +1,82 @@
+.strength-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.strength-card {
+    background: rgba(30, 30, 42, 0.8);
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 2px solid transparent;
+    min-width: 160px;
+}
+
+.attacker-card {
+    border-color: #e63946;
+    box-shadow: 0 0 20px rgba(230, 57, 70, 0.4);
+}
+
+.defender-card {
+    border-color: #4361ee;
+    box-shadow: 0 0 20px rgba(67, 97, 238, 0.4);
+}
+
+.strength-label {
+    display: block;
+    font-size: 0.75rem;
+    color: #6a6a7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.25rem;
+}
+
+.strength-base {
+    display: block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+}
+
+.strength-base.attacker {
+    color: #e63946;
+}
+
+.strength-base.defender {
+    color: #4361ee;
+}
+
+.strength-assists {
+    display: block;
+    font-size: 0.875rem;
+    color: #2ec4b6;
+    min-height: 1.3em;
+}
+
+.strength-total {
+    display: block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: #ffd700;
+    margin-top: 0.25rem;
+}
+
+.vs-badge {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: #6a6a7a;
+    padding: 0.5rem 1rem;
+}
+
+@media (max-width: 640px) {
+    .strength-display {
+        flex-direction: column;
+    }
+
+    .vs-badge {
+        padding: 0;
+    }
+}

@@ -1,0 +1,140 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #e63946;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.logo span {
+    display: block;
+    font-size: 1.2rem;
+    color: #ffd700;
+    letter-spacing: 4px;
+}
+
+.lang-switcher {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.lang-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 2px 8px;
+    color: #6a6a7a;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 200ms ease;
+}
+
+.lang-btn:hover {
+    border-color: #ffd700;
+    color: #fff;
+}
+
+.lang-btn.active {
+    background: rgba(255, 215, 0, 0.2);
+    border-color: #ffd700;
+    color: #ffd700;
+}
+
+.nav-tabs {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.nav-tab {
+    background: rgba(30, 30, 42, 0.8);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 0.5rem 1.25rem;
+    color: #a0a0b0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 250ms ease;
+}
+
+.nav-tab:hover {
+    border-color: #ffd700;
+    color: #fff;
+}
+
+.nav-tab.active {
+    background: #ffd700;
+    border-color: #ffd700;
+    color: #0f0f14;
+}
+
+.score-display {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.score-item {
+    text-align: center;
+    background: rgba(30, 30, 42, 0.8);
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.score-label {
+    display: block;
+    font-size: 0.75rem;
+    color: #6a6a7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.score-value {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.75rem;
+    color: #ffd700;
+}
+
+.score-total {
+    font-size: 1rem;
+    color: #6a6a7a;
+}
+
+@media (max-width: 640px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-left {
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .logo span {
+        font-size: 1rem;
+    }
+}

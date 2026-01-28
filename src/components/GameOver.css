@@ -1,0 +1,115 @@
+.game-over-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    backdrop-filter: blur(10px);
+}
+
+.game-over-card {
+    background: linear-gradient(135deg, #1a1a24, rgba(30, 30, 42, 0.8));
+    border-radius: 16px;
+    padding: 3rem 4.5rem;
+    text-align: center;
+    border: 2px solid #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+    animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.game-over-card h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    color: #ffd700;
+    letter-spacing: 3px;
+    margin: 0 0 2rem;
+}
+
+.final-score {
+    margin-bottom: 0.5rem;
+}
+
+.final-score-value {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    color: #2ec4b6;
+    line-height: 1;
+}
+
+.final-score-label {
+    font-size: 1.5rem;
+    color: #6a6a7a;
+}
+
+.final-percentage {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: #ffd700;
+    margin-bottom: 1rem;
+}
+
+.final-message {
+    color: #a0a0b0;
+    font-size: 1.125rem;
+    margin: 0 0 2rem;
+}
+
+.game-over-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.restart-btn {
+    background: linear-gradient(135deg, #e63946, #b82d3a);
+    border: none;
+    border-radius: 9999px;
+    padding: 1rem 2rem;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 250ms ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.restart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(230, 57, 70, 0.4);
+}
+
+.scoreboard-btn {
+    background: transparent;
+    border: 2px solid #ffd700;
+    border-radius: 9999px;
+    padding: 1rem 2rem;
+    color: #ffd700;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 250ms ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.scoreboard-btn:hover {
+    background: #ffd700;
+    color: #0f0f14;
+    transform: translateY(-2px);
+}

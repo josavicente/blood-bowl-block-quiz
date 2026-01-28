@@ -1,0 +1,53 @@
+.rules-summary {
+    background: rgba(30, 30, 42, 0.8);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.rules-summary h2 {
+    font-size: 0.875rem;
+    color: #6a6a7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 0.5rem;
+}
+
+.rules-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.rule-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dice-count {
+    width: 28px;
+    height: 28px;
+    background: #ffd700;
+    color: #0f0f14;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.rule-text {
+    font-size: 0.875rem;
+    color: #a0a0b0;
+}
+
+@media (max-width: 640px) {
+    .rules-grid {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

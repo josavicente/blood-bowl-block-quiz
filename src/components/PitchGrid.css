@@ -1,0 +1,161 @@
+.pitch-container {
+    background: #2d5016;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.1);
+}
+
+.pitch-instructions {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.pitch-instructions p {
+    margin: 0.25rem 0;
+}
+
+.pitch-instructions .hint {
+    font-size: 0.8rem;
+    color: #ffd700;
+    font-style: italic;
+}
+
+.pitch-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 4px;
+    aspect-ratio: 1;
+    max-width: 350px;
+    margin: 0 auto 1.5rem;
+}
+
+.pitch-cell {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: 150ms ease;
+}
+
+.pitch-cell.highlight {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.pitch-cell.clickable {
+    cursor: pointer;
+}
+
+.pitch-cell.clickable:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+}
+
+.player-token {
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    transition: all 200ms ease;
+}
+
+.player-token.attacker.main {
+    background: linear-gradient(135deg, #e63946, #b82d3a);
+    border: 3px solid white;
+    animation: pulse-attacker 2s infinite;
+}
+
+.player-token.defender.main {
+    background: linear-gradient(135deg, #4361ee, #2f45b8);
+    border: 3px solid white;
+}
+
+.player-token.attacker-team {
+    background: linear-gradient(135deg, #ff8fa3, #ff6b7f);
+    border: 2px dashed rgba(255, 255, 255, 0.6);
+    font-size: 1.2rem;
+}
+
+.player-token.attacker-team.selected {
+    background: linear-gradient(135deg, #2ec4b6, #22a699);
+    border: 3px solid #fff;
+    box-shadow: 0 0 12px rgba(46, 196, 182, 0.6);
+}
+
+.player-token.defender-team {
+    background: linear-gradient(135deg, #7b8cff, #5a6ed4);
+    border: 2px dashed rgba(255, 255, 255, 0.6);
+    font-size: 1.2rem;
+}
+
+.player-token.defender-team.selected {
+    background: linear-gradient(135deg, #2ec4b6, #22a699);
+    border: 3px solid #fff;
+    box-shadow: 0 0 12px rgba(46, 196, 182, 0.6);
+}
+
+@keyframes pulse-attacker {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgba(230, 57, 70, 0);
+    }
+}
+
+.pitch-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: #a0a0b0;
+}
+
+.legend-token {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.legend-item.attacker .legend-token {
+    background: #e63946;
+}
+
+.legend-item.defender .legend-token {
+    background: #4361ee;
+}
+
+.legend-item.attacker-team .legend-token {
+    background: #ff8fa3;
+    border-style: dashed;
+}
+
+.legend-item.defender-team .legend-token {
+    background: #7b8cff;
+    border-style: dashed;
+}
