@@ -1,0 +1,5 @@
+tasks/
+create-prd.mdc
+process-task-list.mdc
+generate-tasks.mdc
+node_modules/
