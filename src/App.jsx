@@ -8,6 +8,7 @@ import { AnswerSection } from './components/AnswerSection';
 import { Feedback } from './components/Feedback';
 import { GameOver } from './components/GameOver';
 import { Scoreboard } from './components/Scoreboard';
+import { FrenzyPushTab } from './components/FrenzyPushTab';
 import { useLanguage } from './hooks/useLanguage';
 import './App.css';
 
@@ -93,6 +94,10 @@ function App() {
               onViewScoreboard={handleViewScoreboard}
             />
           )}
+        </main>
+      ) : view === 'frenzy' ? (
+        <main className="main-content">
+          <FrenzyPushTab />
         </main>
       ) : (
         <Scoreboard />
